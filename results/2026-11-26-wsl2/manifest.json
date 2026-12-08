@@ -1,0 +1,44 @@
+{
+  "system": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "machine": "x86_64",
+  "seed": 20261126,
+  "queries": 131072,
+  "warmup": 12,
+  "rounds": 7,
+  "forks": 3,
+  "affinity": [
+    2
+  ],
+  "traces": {
+    "keys-12288-hit-0.txt": {
+      "sha256": "82a25441280e7a992fe8b4553f1b759789e43170a41c9ffe49c1080c50d53baf",
+      "hits": 0,
+      "checksum": 0
+    },
+    "keys-12288-hit-50.txt": {
+      "sha256": "cb6860fe76007863ff31740e2a7b7cbe56dfe85bfbc905075e9d63a8db24c837",
+      "hits": 65536,
+      "checksum": 403161295
+    },
+    "keys-12288-hit-100.txt": {
+      "sha256": "d0e4044f2d7bd2143a3168630a7dc06ba84acea6a4c018d43ab532914ae8be82",
+      "hits": 131072,
+      "checksum": 806000291
+    },
+    "keys-98304-hit-0.txt": {
+      "sha256": "c705c65e1ae3e90c4e097ce3d1cda422682bff45be82d04c57e1d1890cf3b3ff",
+      "hits": 0,
+      "checksum": 0
+    },
+    "keys-98304-hit-50.txt": {
+      "sha256": "58405284863fad99c2f1537272c4868b0cdf793408b31bfb06cea838a4063fad",
+      "hits": 65536,
+      "checksum": 3222045467
+    },
+    "keys-98304-hit-100.txt": {
+      "sha256": "83c348434bba21a33108b1f154e074f66cbb8ea54566d525cb2b5cc47efa3b20",
+      "hits": 131072,
+      "checksum": 6440174091
+    }
+  }
+}
